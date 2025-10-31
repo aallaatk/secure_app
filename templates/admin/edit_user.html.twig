@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit User{% endblock %}
+
+{% block body %}
+<h1>Edit User #{{ form.vars.value.id }}</h1>
+
+{{ form_start(form) }}
+    {{ form_row(form.email) }}
+    {{ form_row(form.roles) }}
+    {{ form_row(form.plainPassword) }}
+    <button type="submit">Save</button>
+{{ form_end(form) }}
+
+<p><a href="{{ path('admin_users') }}">Back to users list</a></p>
+{% endblock %}
